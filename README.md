@@ -1,17 +1,17 @@
-# rc-textarea
+# @rc-component/textarea
 
 [![NPM version][npm-image]][npm-url] [![dumi](https://img.shields.io/badge/docs%20by-dumi-blue?style=flat-square)](https://github.com/umijs/dumi) [![npm download][download-image]][download-url] [![build status][github-actions-image]][github-actions-url] [![Codecov][codecov-image]][codecov-url] [![bundle size][bundlephobia-image]][bundlephobia-url]
 
-[npm-image]: http://img.shields.io/npm/v/rc-textarea.svg?style=flat-square
-[npm-url]: http://npmjs.org/package/rc-textarea
+[npm-image]: https://img.shields.io/npm/v/@rc-component/textarea.svg?style=flat-square
+[npm-url]: https://npmjs.org/package/@rc-component/textarea
 [github-actions-image]: https://github.com/react-component/textarea/workflows/CI/badge.svg
 [github-actions-url]: https://github.com/react-component/textarea/actions
 [codecov-image]: https://img.shields.io/codecov/c/github/react-component/textarea/master.svg?style=flat-square
 [codecov-url]: https://codecov.io/gh/react-component/textarea/branch/master
-[download-image]: https://img.shields.io/npm/dm/rc-textarea.svg?style=flat-square
-[download-url]: https://npmjs.org/package/rc-textarea
-[bundlephobia-url]: https://bundlephobia.com/result?p=rc-textarea
-[bundlephobia-image]: https://badgen.net/bundlephobia/minzip/rc-textarea
+[download-image]: https://img.shields.io/npm/dm/@rc-component/textarea.svg?style=flat-square
+[download-url]: https://npmjs.org/package/@rc-component/textarea
+[bundlephobia-url]: https://bundlephobia.com/result?p=@rc-component/textarea
+[bundlephobia-image]: https://badgen.net/bundlephobia/minzip/@rc-component/textarea
 
 Pretty Textarea react component used in [ant.design](https://ant.design).
 
@@ -21,15 +21,19 @@ https://react-component.github.io/textarea/
 
 ## Install
 
-[![rc-textarea](https://nodei.co/npm/rc-textarea.png)](https://npmjs.org/package/rc-textarea)
+```sh
+npm install @rc-component/textarea
+```
 
 ## Usage
 
-```js
-import Textarea from 'rc-textarea';
-import { render } from 'react-dom';
+With React 18 or newer, mount the component into an element such as `<div id="root"></div>`:
 
-render(<Textarea />, mountNode);
+```jsx
+import Textarea from '@rc-component/textarea';
+import { createRoot } from 'react-dom/client';
+
+createRoot(document.getElementById('root')).render(<Textarea />);
 ```
 
 ## API
@@ -52,4 +56,4 @@ npm start
 
 ## License
 
-rc-textarea is released under the MIT license.
+@rc-component/textarea is released under the MIT license.
