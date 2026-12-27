@@ -65,6 +65,8 @@ const ResizableTextArea = React.forwardRef<ResizableTextAreaRef, TextAreaProps>(
     }, [autoSize]);
 
     const needAutoSize = !!autoSize;
+    const visiblePlaceholder =
+      mergedValue === '' ? restProps.placeholder : undefined;
 
     // =============================== Resize ===============================
     const [resizeState, setResizeState] =
@@ -84,7 +86,14 @@ const ResizableTextArea = React.forwardRef<ResizableTextAreaRef, TextAreaProps>(
       if (needAutoSize) {
         startResize();
       }
-    }, [value, minRows, maxRows, needAutoSize]);
+    }, [
+      value,
+      visiblePlaceholder,
+      restProps.wrap,
+      minRows,
+      maxRows,
+      needAutoSize,
+    ]);
 
     useLayoutEffect(() => {
       if (resizeState === RESIZE_START) {
